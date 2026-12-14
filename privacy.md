@@ -1,15 +1,29 @@
-# Burger Empire - Gizlilik Politikası / Privacy Policy
+# Burger Republic (Burger Empire) — Gizlilik Politikası / Privacy Policy
 
-Son güncelleme / Last updated: 13 Aralık 2026
+15 Aralık 2026 · 15 December 2026
 
 ## Türkçe
 
-Burger Empire tamamen çevrimdışı çalışan, tek oyunculu bir oyundur. Uygulama kişisel veri toplamaz, saklamaz, paylaşmaz ve satmaz. Hesap, giriş, reklam, analiz veya üçüncü taraf SDK'sı yoktur. Oyun ilerlemeniz ve ayarlarınız yalnızca cihazınızda yerel olarak saklanır ve uygulamayı sildiğinizde kaldırılır. Uygulama sunuculara veri göndermez.
+Temel oyunu hesap açmadan, çevrimdışı oynayabilirsiniz. İlerleme ve ayarlar cihazınızda saklanır. Uygulamayı sildiğinizde yerel oyun verileri kaldırılır. Geliştirici kişisel veri toplamaz, paylaşmaz veya satmaz. Oyunda reklam ve davranış analizi yoktur.
 
-Bu politikadaki değişiklikler bu sayfada yayımlanır. Sorularınız için bu deponun Issues bölümünü kullanabilirsiniz.
+Butik, ürün ve fiyatları göstermek, satın alımları doğrulamak ve önceki alışverişlerinizi geri yüklemek için Apple’ın StoreKit hizmetini kullanır. Bu işlemler internet bağlantısı gerektirebilir. Apple ödemeleri işler. Oyun, Apple’ın doğruladığı ürünleri kullanıma açar. Geliştirici kart bilgilerinizi almaz.
 
 ## English
 
-Burger Empire is a fully offline single-player game. The app does not collect, store, share or sell any personal data. There are no accounts, logins, ads, analytics or third-party SDKs. Your game progress and settings are stored locally on your device only and are removed when you delete the app. The app does not send data to any server.
+You can play offline without a game account. Progress and settings are stored on your device. Deleting the app removes local game data. The developer does not collect, share or sell personal data. There are no ads or behavioral analytics.
 
-Changes to this policy will be published on this page. For questions, please use the Issues section of this repository.
+The Boutique uses Apple’s StoreKit to display products and prices, verify purchases and restore previously purchased items. These features may require an internet connection. Apple processes payments. The game unlocks items verified by Apple. The developer does not receive your card details.
+
+## Português (Brasil)
+
+Você pode jogar offline sem criar uma conta. O progresso e as configurações ficam no dispositivo. Excluir o aplicativo remove os dados locais do jogo. O desenvolvedor não coleta, compartilha nem vende dados pessoais. Não há anúncios nem análise de comportamento.
+
+A loja usa o StoreKit da Apple para exibir produtos e preços, verificar compras e restaurar itens adquiridos. Essas funções podem exigir acesso à internet. A Apple processa os pagamentos. O jogo libera os itens verificados pela Apple. O desenvolvedor não recebe os dados do seu cartão.
+
+## Español (México)
+
+Puedes jugar sin conexión y sin crear una cuenta. Tu progreso y tus ajustes se guardan en tu dispositivo. Al eliminar la app se borran los datos locales del juego. El desarrollador no recopila, comparte ni vende datos personales. No hay anuncios ni análisis del comportamiento.
+
+La tienda usa StoreKit de Apple para mostrar productos y precios, verificar compras y restaurar artículos adquiridos. Estas funciones pueden requerir conexión a internet. Apple procesa los pagos. El juego desbloquea los artículos verificados por Apple. El desarrollador no recibe los datos de tu tarjeta.
+
+[Apple Privacy](https://www.apple.com/legal/privacy/) · [İletişim / Contact / Contato / Contacto](https://github.com/buyukmert/burger-empire-legal/issues)
